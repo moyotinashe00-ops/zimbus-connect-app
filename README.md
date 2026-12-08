@@ -4,7 +4,7 @@ Book intercity buses across Zimbabwe: search trips, pick your seats, pay with yo
 
 ## Download for Android
 
-### [⬇ Download ZimBus Connect 1.0.0 (APK, 63 MB)](https://github.com/moyotinashe00-ops/zimbus-connect-app/raw/main/ZimBus-Connect-1.0.0.apk)
+### [⬇ Download ZimBus Connect 1.0.1 (APK, 63 MB)](https://github.com/moyotinashe00-ops/zimbus-connect-app/raw/main/ZimBus-Connect-1.0.1.apk)
 
 **How to install**
 
@@ -15,6 +15,11 @@ Book intercity buses across Zimbabwe: search trips, pick your seats, pay with yo
 **Updating from an older test version?** Uninstall the old ZimBus Connect app first, then install this one.
 
 ## Release notes
+
+**1.0.1** (8 December 2026)
+
+- Fixed ZimBot not connecting.
+- ZimBot now waits for the server to wake up and tells you why if it still can't connect.
 
 **1.0.0** (8 December 2026)
 
@@ -28,4 +33,4 @@ The first request after a quiet period can take up to a minute while the server 
 
 ---
 
-SHA-256 of the APK: `274f7687e69cdc4dced4a741816f5bdd6b43aed27fe3705bcc5d9d262b4d474e`
+SHA-256 of the APK: `eac3b06a2a54812eeac1619d59f664c6c9c215ce6781ae60af9341338152e150`
